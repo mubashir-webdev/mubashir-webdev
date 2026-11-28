@@ -121,11 +121,12 @@ A college-related web development project.
 
 ---
 
+
 ## CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubashir-webdev&bg_color=0B1220&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=mubashir-webdev&bg_color=0B1220&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity"/>
 
 </div>
 

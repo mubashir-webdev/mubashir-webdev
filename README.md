@@ -1,154 +1,170 @@
+ <div align="center">
 
-# Muhammad Mubashir
+<!-- Animated Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=150&section=header&text=MUHAMMAD%20MUBASHIR&fontSize=38&fontColor=38BDF8&animation=fadeIn&fontAlignY=50&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=14&descAlignY=75&descColor=CBD5E1" />
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Full-Stack+Web+Developer;MERN+Stack+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Experiences" alt="Typing SVG" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=60&lines=Full-Stack+Web+Developer;MERN+Stack+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Products" alt="Developer Introduction" />
-
-  <h3>Full-Stack Web Developer | MERN Stack Developer</h3>
-
-  <p>Building ideas into meaningful digital experiences.</p>
-
-  <img src="https://komarev.com/ghpvc/?username=mubashir-webdev&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile Views"/>
+<p>
+  <a href="https://github.com/mubashir-webdev">
+    <img src="https://img.shields.io/badge/GitHub-Profile-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  </a>
+  <a href="https://mubashir-webdev.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0B1220?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mubashir-webdev&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
+</p>
 
 </div>
 
 ---
 
-## About Me
+## ABOUT ME
 
-I'm **Muhammad Mubashir**, a passionate Full-Stack Web Developer from Pakistan. I enjoy transforming ideas into modern, responsive, and user-friendly web applications.
+I'm **Muhammad Mubashir**, a passionate Full-Stack Web Developer from Pakistan, focused on building modern, responsive, and user-friendly web applications.
 
-My focus is on building practical digital products, developing clean interfaces, and creating reliable backend solutions.
+- Building real-world applications with modern technologies.
+- Developing scalable backend systems and REST APIs.
+- Working with databases and application architecture.
+- Exploring modern UI/UX and software development practices.
+- Continuously learning and improving my development skills.
 
-- **Currently Building:** College Management System (Final Year Project)
-- **Development Focus:** React.js, Node.js and MERN Stack
-- **Interests:** Full-Stack Development, UI/UX and Software Engineering
-- **Professional Goal:** Building scalable and impactful digital products
-- **Open To:** Development opportunities, internships and collaboration
-- **Location:** Pakistan
+**Currently working on:** College Management System (Final Year Project).
+
+**Primary focus:** MERN Stack Development | Full-Stack Engineering | Database Management.
 
 ---
 
-## Technical Skills
+## TECHNICAL SKILLS
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css&theme=dark" />
 
 ### Frontend Development
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend Technologies"/>
-</div>
+<img src="https://skillicons.dev/icons?i=react,bootstrap&theme=dark" />
 
 ### Backend Development
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Technologies"/>
-</div>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-### Database
+### Databases
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="Database Technologies"/>
-</div>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
 
-### Development Tools
+### Mobile Development
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
+
+### Development Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,powershell&theme=dark" />
+
 </div>
 
 ---
 
-## Featured Projects
+## FEATURED PROJECTS
 
-### College Management System
+### 01. College Management System
+A comprehensive college management solution focused on managing academic operations and digitalizing college workflows.
 
-A Final Year Project focused on developing a digital college management solution.
+**Focus:** MERN Stack | Database Management | Full-Stack Development
 
-**Focus:** Full-Stack Development, database management and practical problem solving.
+### 02. Personal Portfolio
+A personal developer portfolio showcasing projects, technical skills, and development journey.
 
-### Personal Portfolio
+**Focus:** Web Development | UI/UX | Responsive Design
 
-A personal developer portfolio showcasing my projects, technical skills and development journey.
+### 03. Booking System
+A web-based booking application focused on managing booking workflows.
 
-**Live Website:** [Visit Portfolio](https://mubashir-webdev.vercel.app)
+**Focus:** JavaScript | Web Development
 
-### Explore More Projects
+### 04. CMS-GCT
+A college-related web development project.
 
-[GitHub Repositories](https://github.com/mubashir-webdev?tab=repositories)
-
----
-
-## GitHub Statistics
+**Focus:** HTML | CSS | JavaScript
 
 <div align="center">
 
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mubashir-webdev&theme=github_dark" alt="GitHub Statistics"/>
-
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mubashir-webdev&theme=github_dark" alt="Most Used Languages"/>
+<a href="https://github.com/mubashir-webdev?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+</a>
 
 </div>
 
 ---
 
-## Contribution Streak
+## GITHUB STATISTICS
 
 <div align="center">
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=mubashir-webdev&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8" alt="GitHub Contribution Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mubashir-webdev&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubashir-webdev&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" />
 
 </div>
 
 ---
 
-## Contribution Activity
+## CONTRIBUTION STREAK
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubashir-webdev&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=38BDF8&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=mubashir-webdev&theme=transparent&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" />
 
 </div>
 
 ---
 
-## Developer Journey
+## CONTRIBUTION ACTIVITY
 
-My development journey is driven by continuous learning, practical experience and problem solving.
+<div align="center">
 
-My current priorities:
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mubashir-webdev&bg_color=0B1220&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+---
+
+## DEVELOPER JOURNEY
+
+My development journey is driven by continuous learning, practical experience, and problem-solving.
+
+**Current priorities:**
 
 - Building real-world web applications.
 - Improving frontend architecture and React development.
 - Strengthening backend development with Node.js and Express.
 - Learning better database design and management.
 - Creating responsive and accessible user interfaces.
-- Writing maintainable and efficient code.
+- Writing clean, maintainable, and efficient code.
 
 ---
 
-## Let's Connect
+## LET'S CONNECT
 
-I'm always interested in connecting with developers, collaborating on meaningful projects and exploring new opportunities.
-
-<div align="center">
-
-  <a href="https://github.com/mubashir-webdev">
-    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-  </a>
-
-  <a href="https://mubashir-webdev.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/>
-  </a>
-
-</div>
-
----
+I'm always interested in connecting with developers, collaborating on meaningful projects, and exploring new opportunities.
 
 <div align="center">
 
-  <h3>BUILD. LEARN. INNOVATE.</h3>
+<a href="https://github.com/mubashir-webdev">
+<img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" />
+</a>
+<a href="https://mubashir-webdev.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
+</a>
 
-  <p>Creating useful digital experiences through technology.</p>
+<br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:2563EB,100:8B5CF6&height=100&section=footer" width="100%" alt="Profile Footer"/>
+**BUILD. LEARN. INNOVATE.**
+
+<sub>Creating meaningful digital experiences through technology.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=65&section=footer&animation=fadeIn" />
 
 </div>

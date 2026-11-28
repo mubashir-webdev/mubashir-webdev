@@ -35,35 +35,66 @@ I'm **Muhammad Mubashir**, a passionate Full-Stack Web Developer from Pakistan, 
 
 ---
 
+
 ## TECHNICAL SKILLS
 
 <div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
 
 ### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=cpp,js,html,css&theme=dark" />
 
+</td>
+<td align="center" width="50%">
+
 ### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=react,bootstrap&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
 
 ### Backend Development
 
 <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
+</td>
+<td align="center" width="50%">
+
 ### Databases
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
 
 ### Mobile Development
 
 <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
 
+</td>
+<td align="center" width="50%">
+
 ### Development Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,powershell&theme=dark" />
 
+</td>
+</tr>
+</table>
+
 </div>
+
 
 ---
 
